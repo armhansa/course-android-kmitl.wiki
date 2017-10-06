@@ -50,16 +50,16 @@ method in MainActivity:
         });
     }
 
-Add in build.gradle (Project:..)
+Add in build.gradle (Project:..) : 
     mavenCentral()
     maven { url 'https://maven.google.com' }
 
-Add in build.gradle (app:..)
+Add in build.gradle (app:..) : 
     // edit image
     compile 'com.github.bumptech.glide:glide:4.1.1'
     annotationProcessor 'com.github.bumptech.glide:compiler:4.1.1'
 
-Grid Use RecyclerView
+Grid Use RecyclerView : 
 
 // For use grid (RecyclerView)
     compile 'com.android.support:recyclerview-v7:26.1.0'
