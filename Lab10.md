@@ -40,6 +40,16 @@
 > }
 
 ## คำสั่งต่างๆที่ใช่ใน Terminal
+1. gradlew fullCoverageReport
+    ใช้ในการสร้าง Report เพื่อดูว่าการ Unit Test ได้ Coverage กี่ %
+2. gradlew tasks
+    ใช้ในการเรียกดูว่ามี Tasks ไหนรันอยู่บ้าง
+3. gradlew testDebugUnitTest
+    ใช้เพื่อรันตัวดีบักขึ้นมา จะได้ข้อมูลของ Coverage อีกแบบ
 
 ## ตำแหน่งไฟล์สำคัญต่างๆใน Unit Test
 
+
+
+**Monkey Test**
+**โค๊ดอยู่ใน link การบ้าน**
