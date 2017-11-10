@@ -2,7 +2,7 @@
 ## Installing
 เพิ่มลงใน build.gradle ในระดับของแอพ ดังนี้
 1. เพิ่มลงในบรรทัดที่ 2
-> apply plugin: 'jacoco' < 
+> apply plugin: 'jacoco'
 2. เพิ่มลงในบรรทัดที่ 16
 > debug {
             testCoverageEnabled true
